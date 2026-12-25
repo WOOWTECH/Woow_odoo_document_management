@@ -60,6 +60,12 @@ split in two roles, and this section states plainly what each role saw.
 
 None so far.
 
+## Third-party artwork
+
+- App icon (`static/description/icon.png`, 18.0.2.0.1): the glyph `folder-file` of Material Design Icons
+  7.4.47 (Pictogrammers, Apache-2.0) in white on WoowTech's blue tile (#6183FC). It is a general-purpose
+  icon set; nothing was taken from a document application.
+
 ## Pull request declarations
 
 | PR / branch | Lane | Declaration |
@@ -85,3 +91,4 @@ None so far.
 | fix1/fpdf | fpdf (fix round 1) | Written only from WoowTech's specification, this module's code, Odoo 18 Community core and public Odoo developer documentation; no other document module opened. |
 | integ/18.0.2.0.0 (merges of the branches above, resolution of shared lists, cross-feature tests, release documents) | integration | Written only from WoowTech's specification, this module's code, Odoo 18 Community core and public Odoo developer documentation; no other document module opened. |
 | translation fragment of the coordinator (Traditional Chinese catalog of release 18.0.2) | translation | Written only from WoowTech's specification, this module's code, Odoo 18 Community core and public Odoo developer documentation; no other document module opened. |
+| fix/app-icon-and-module-info (18.0.2.0.1: app icon, icon on the app menu, Traditional Chinese module summary) | icon | Written only from this module's code, Odoo 18 Community core and public Odoo developer documentation; the glyph is from Material Design Icons (see "Third-party artwork"); no other document module opened. |
